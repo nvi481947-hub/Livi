@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "824844953186",
+    "project_id": "livi-b3ca6",
+    "storage_bucket": "livi-b3ca6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824844953186:android:2db65789261403cb56533b",
+        "android_client_info": {
+          "package_name": "com.example.livi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "824844953186-qjefthcvtvtgm00ct89cpckm9fvklkj3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.livi",
+            "certificate_hash": "33b5244458394a3c66c6653c1f83aa3d5cba5045"
+          }
+        },
+        {
+          "client_id": "824844953186-h6rq5u6r4ivif974rddbftdfcsbu0drl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeOW9fickKZCDutC09TaAmpb-oBIQP7X0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "824844953186-h6rq5u6r4ivif974rddbftdfcsbu0drl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
